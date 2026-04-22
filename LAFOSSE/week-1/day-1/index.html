@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Now Playing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-4 text-center">
+
+                <header>
+                    <h1>Now Playing</h1>
+                </header>
+
+                <section>
+                    <div>
+                        <img src="cover.jpeg" alt="Album Art" class="img-fluid rounded mb-3" style="width: 100%;">
+                    </div>
+                    <div>
+                        <h2 class="fw-bold mt-2">Song Title</h2>
+                        <p class="text-muted">Artist Name</p>
+                    </div>
+                </section>
+
+                <section>
+                    <div>
+                        <p>1:24 / 3:47</p>
+                        <input type="range" min="0" max="100" value="40">
+                    </div>
+                </section>
+
+                <section>
+                    <div>
+                        <button>Previous</button>
+                        <button>Play</button>
+                        <button>Next</button>
+                    </div>
+                </section>
+
+                <footer>
+                    <nav>
+                        <a href="#">Now Playing</a>
+                        <a href="#">Search</a>
+                        <a href="#">Library</a>
+                        <a href="#">Profile</a>
+                    </nav>
+                </footer>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
